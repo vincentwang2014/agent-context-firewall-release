@@ -57,7 +57,7 @@ Also:
 - A program you allow to run as administrator can turn ACF off; that is true of any security software on the computer.
 - ACF is one layer of protection, not the only one to rely on.
 
-The full list is in the [known limitations](https://github.com/vincentwang2014/agent-context-firewall-release/releases/download/v0.4.0-beta.7/KNOWN_LIMITATIONS_en.md); each entry says what it means for you and what you can do.
+The full list is in the [known limitations](https://github.com/vincentwang2014/agent-context-firewall-release/releases/download/v0.4.0-beta.8/KNOWN_LIMITATIONS_en.md); each entry says what it means for you and what you can do.
 
 ## Supported AI tools and systems
 
@@ -76,13 +76,13 @@ Planned: OpenClaw and others. Need another AI tool supported? [Tell us](mailto:a
 
 ## Download and install
 
-**Current version: [0.4.0-beta.7](../../releases/tag/v0.4.0-beta.7) (beta).** This is an early beta, meant for friends willing to test it and send feedback. The release page has the install steps for each system, signature fingerprints and what changed in this version.
+**Current version: [0.4.0-beta.8](../../releases/tag/v0.4.0-beta.8) (beta).** This is an early beta, meant for friends willing to test it and send feedback. The release page has the install steps for each system, signature fingerprints and what changed in this version.
 
 | System | Download | Install |
 |---|---|---|
-| Windows 10 / 11 | [ACF-Setup.exe](https://github.com/vincentwang2014/agent-context-firewall-release/releases/download/v0.4.0-beta.7/ACF-Setup.exe) | Run it. It is signed through Microsoft Artifact Signing by the publisher “Meng Wang.” |
-| macOS 13 or later | [acf-0.4.0-beta.7-mac-universal.pkg](https://github.com/vincentwang2014/agent-context-firewall-release/releases/download/v0.4.0-beta.7/acf-0.4.0-beta.7-mac-universal.pkg) | Double-click it, follow the steps and enter an administrator password. The package is notarized by Apple. |
-| Linux (amd64) | [acf-0.4.0-beta.7-linux-amd64.run](https://github.com/vincentwang2014/agent-context-firewall-release/releases/download/v0.4.0-beta.7/acf-0.4.0-beta.7-linux-amd64.run) | Open a terminal in the download folder and run `sh acf-0.4.0-beta.7-linux-amd64.run`. It checks the signatures, then installs. |
+| Windows 10 / 11 | [ACF-Setup.exe](https://github.com/vincentwang2014/agent-context-firewall-release/releases/download/v0.4.0-beta.8/ACF-Setup.exe) | Run it. It is signed through Microsoft Artifact Signing by the publisher “Meng Wang.” |
+| macOS 13 or later | [acf-0.4.0-beta.8-mac-universal.pkg](https://github.com/vincentwang2014/agent-context-firewall-release/releases/download/v0.4.0-beta.8/acf-0.4.0-beta.8-mac-universal.pkg) | Double-click it, follow the steps and enter an administrator password. The package is notarized by Apple. |
+| Linux (amd64) | [acf-0.4.0-beta.8-linux-amd64.tar.gz](https://github.com/vincentwang2014/agent-context-firewall-release/releases/download/v0.4.0-beta.8/acf-0.4.0-beta.8-linux-amd64.tar.gz) | Extract the archive, open a terminal in its folder, then run `sudo sh ./install.run`. It authenticates the package, extracts only decision files into a temporary directory, then checks the clock; a refusal reports the temporary writes. |
 
 The control panel opens by itself when installation is done. Later, open "ACF Control Panel" from the Start menu, Launchpad or the applications menu, or run `acf panel` in a terminal (macOS, Linux).
 

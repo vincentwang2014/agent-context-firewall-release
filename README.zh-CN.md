@@ -57,7 +57,7 @@ Agent Context Firewall（ACF）装在你的电脑上，守在这些交接点上�
 - 你同意以管理员身份运行的程序可以关掉 ACF；本机上的任何安全软件都是这样。
 - ACF 是一层防护，不应作为唯一的防护。
 
-完整清单见 [已知保护缺口](https://github.com/vincentwang2014/agent-context-firewall-release/releases/download/v0.4.0-beta.7/KNOWN_LIMITATIONS_zh.md)，每一条都写了对你的影响和你可以怎么做。
+完整清单见 [已知保护缺口](https://github.com/vincentwang2014/agent-context-firewall-release/releases/download/v0.4.0-beta.8/KNOWN_LIMITATIONS_zh.md)，每一条都写了对你的影响和你可以怎么做。
 
 ## 支持的 AI 工具和系统
 
@@ -76,13 +76,13 @@ Agent Context Firewall（ACF）装在你的电脑上，守在这些交接点上�
 
 ## 下载和安装
 
-**当前版本：[0.4.0-beta.7](../../releases/tag/v0.4.0-beta.7)（测试版）。** 这是早期测试版，给愿意试用并反馈的朋友。发布页有每个系统的安装步骤、签名指纹和本版的改动。
+**当前版本：[0.4.0-beta.8](../../releases/tag/v0.4.0-beta.8)（测试版）。** 这是早期测试版，给愿意试用并反馈的朋友。发布页有每个系统的安装步骤、签名指纹和本版的改动。
 
 | 系统 | 下载 | 安装 |
 |---|---|---|
-| Windows 10 / 11 | [ACF-Setup.exe](https://github.com/vincentwang2014/agent-context-firewall-release/releases/download/v0.4.0-beta.7/ACF-Setup.exe) | 运行它。安装程序由发布者“Meng Wang”通过 Microsoft Artifact Signing 签名。 |
-| macOS 13 及以上 | [acf-0.4.0-beta.7-mac-universal.pkg](https://github.com/vincentwang2014/agent-context-firewall-release/releases/download/v0.4.0-beta.7/acf-0.4.0-beta.7-mac-universal.pkg) | 双击，按提示操作，输入管理员密码。安装包经过 Apple 公证。 |
-| Linux（amd64） | [acf-0.4.0-beta.7-linux-amd64.run](https://github.com/vincentwang2014/agent-context-firewall-release/releases/download/v0.4.0-beta.7/acf-0.4.0-beta.7-linux-amd64.run) | 在下载文件夹打开终端，运行 `sh acf-0.4.0-beta.7-linux-amd64.run`。它先核对签名，再安装。 |
+| Windows 10 / 11 | [ACF-Setup.exe](https://github.com/vincentwang2014/agent-context-firewall-release/releases/download/v0.4.0-beta.8/ACF-Setup.exe) | 运行它。安装程序由发布者“Meng Wang”通过 Microsoft Artifact Signing 签名。 |
+| macOS 13 及以上 | [acf-0.4.0-beta.8-mac-universal.pkg](https://github.com/vincentwang2014/agent-context-firewall-release/releases/download/v0.4.0-beta.8/acf-0.4.0-beta.8-mac-universal.pkg) | 双击，按提示操作，输入管理员密码。安装包经过 Apple 公证。 |
+| Linux（amd64） | [acf-0.4.0-beta.8-linux-amd64.tar.gz](https://github.com/vincentwang2014/agent-context-firewall-release/releases/download/v0.4.0-beta.8/acf-0.4.0-beta.8-linux-amd64.tar.gz) | 解压后，在解压出的文件夹打开终端，运行 `sudo sh ./install.run`。它先认证软件包，仅把决策文件提取到临时目录，再检查时钟；拒绝时说明已写入临时文件。 |
 
 装好后控制面板会自己打开。以后从开始菜单、启动台或应用菜单打开“ACF 控制面板”，也可以在终端运行 `acf panel`（macOS、Linux）。
 
